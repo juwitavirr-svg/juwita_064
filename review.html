@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juju Matchalatte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <div class="logo">Juju Matchalatte 🍵</div>
+
+            <!-- Menu -->
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="review.html">Review</a></li>
+            </ul>
+            <!-- Cart -->
+      <div class="cart-box">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count">0</span>
+      </div>
+
+        </nav>
+    </header>
+
+
+<section class="review-section">
+
+    <div class="review-title">
+        <h2>Customer Reviews</h2>
+        <p>Bagikan pengalamanmu bersama Juju Matchalatte 🍵</p>
+    </div>
+
+    <!-- tombol admin -->
+    <div class="admin-box">
+        
+    </div>
+
+    <!-- form review -->
+    <div class="review-form-box">
+        <input type="text" id="namaReview" placeholder="Nama">
+
+        <div class="rating-box">
+            <span onclick="pilihBintang(1)" id="star1">★</span>
+            <span onclick="pilihBintang(2)" id="star2">★</span>
+            <span onclick="pilihBintang(3)" id="star3">★</span>
+            <span onclick="pilihBintang(4)" id="star4">★</span>
+            <span onclick="pilihBintang(5)" id="star5">★</span>
+        </div>
+
+        <textarea id="komentarReview" placeholder="Tulis review..."></textarea>
+
+        <input type="file" id="gambarReview" accept="image/*">
+
+        <button onclick="tambahReview()">Kirim Review</button>
+    </div>
+
+    <!-- container review -->
+    <div class="review-container" id="review-container"></div>
+
+</section>
+
+<script src="admin.js"></script>
+<script src="REV.JS"></script>
+</body>
+</html>

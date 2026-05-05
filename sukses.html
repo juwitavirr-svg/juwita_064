@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pesanan Berhasil - Matcha Cafe</title>
+  
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+
+  <!-- HALAMAN SUKSES + STRUK -->
+  <div class="sukses-wrapper">
+
+    <div class="sukses-ikon">✅</div>
+    <h1 class="sukses-judul">Pesanan Berhasil!</h1>
+    <p class="sukses-sub">Terima kasih telah memesan di Jujumatchaletta 🍵</p>
+
+    <!-- STRUK -->
+    <div class="struk" id="struk">
+
+      <div class="struk-header">
+        <h2> Jujumatchaletta 🍵  </h2>
+        <p id="struk-tanggal"></p>
+        <p id="struk-kode"></p>
+      </div>
+
+      <div class="struk-garis"></div>
+
+      <div class="struk-info">
+        <p><strong>Nama:</strong> <span id="struk-nama"></span></p>
+        <p><strong>No. HP:</strong> <span id="struk-hp"></span></p>
+        <p><strong>Catatan:</strong> <span id="struk-catatan"></span></p>
+        <p><strong>Metode Bayar:</strong> <span id="struk-metode"></span></p>
+      </div>
+
+      <div class="struk-garis"></div>
+
+      <div class="struk-item" id="struk-item"></div>
+
+      <div class="struk-garis"></div>
+
+      <div class="struk-total" id="struk-total"></div>
+
+      <div class="struk-footer">
+        <p>Pesanan akan siap dalam 30-60 menit</p>
+        <p>Terima kasih sudah berkunjung! ☕</p>
+      </div>
+
+    </div>
+    
+    <div class="struk-cetak" id="struk-cetak">
+    <div class="struk-cetak-box">
+        <h2>Jujumatchaletta 🍵</h2>
+        <p id="cetak-tanggal"></p>
+        <p id="cetak-kode"></p>
+
+        <hr>
+
+        <div id="cetak-item"></div>
+
+        <hr>
+
+        <div id="cetak-total"></div>
+
+        <button class="tombol-kembali-struk" onclick="tutupStruk()">
+            ← Kembali
+        </button>
+    </div>
+</div>
+
+    <div class="sukses-tombol">
+      <button class="tombol-cetak" onclick="cetakStruk()">🧾 Cetak Struk</button>
+      <a href="index.html" class="tombol-home">Kembali ke Home</a>
+    </div>
+
+  </div>
+
+  <script src="scripttt.js"></script>
+  <script src="pembayran.js"></script>
+</body>
+</html>

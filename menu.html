@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Matcha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+      
+      <!-- Logo -->
+      <div class="logo"> Juju Matchalatte 🍵</div>
+
+      <!-- Menu -->
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+        <li><a href="menu.html"class="active">Menu</a></li>
+        <li><a href="review.html">Review</a></li>
+      </ul>
+
+    <a href="keranjang.html" class="cart-link">
+    <div class="cart-box">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-text">Keranjang</span>
+        <span class="cart-count">0</span>
+    </div>
+</a>
+
+    </nav>
+  </header>
+
+<section class="menu">
+
+    <div class="title-box">
+        <span>— OUR MENU</span>
+        <h1>
+            Pilihan <i>Favorit</i><br>
+            Para Matcha Lover
+        </h1>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter-menu">
+            <button class="active" data-filter="all">Semua</button>
+            <button data-filter="hot">Hot</button>
+            <button data-filter="iced">Iced</button>
+            <button data-filter="special">Special</button>
+        </div>
+
+    <!-- Card Menu -->
+    <div class="menu-container">
+
+        <div class="card">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/45/9a/fb/459afbc3f9000c8001ab06e67549b924.jpg" alt="Iced Matcha Latte">
+                <span class="label">Best Seller</span>
+            </div>
+
+            <div class="content">
+                <h2>Iced Matcha Latte</h2>
+                <p>
+                    Matcha premium dipadukan susu segar pilihan,
+                    menghasilkan rasa lembut dan segar.
+                </p>
+
+                <div class="price-box">
+                    <h3>Rp 28.000</h3>
+                     <button onclick="tambahKeKeranjang('Iced Matcha Latte','28000','https://i.pinimg.com/1200x/45/9a/fb/459afbc3f9000c8001ab06e67549b924.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/2e/65/1d/2e651d086c16765818d37f7e25bcba73.jpg" alt="Matcha Tiramisu Latte">
+                <span class="label">New</span>
+            </div>
+
+            <div class="content">
+                <h2>Matcha Tiramisu Latte</h2>
+                <p>
+                    Perpaduan matcha bold dengan cream mascarpone
+                    yang lembut dan premium.
+                </p>
+
+                <div class="price-box">
+                    <h3>Rp 33.000</h3>
+                    <button onclick="tambahKeKeranjang('Matcah Tiramisu latte','33000','https://i.pinimg.com/1200x/2e/65/1d/2e651d086c16765818d37f7e25bcba73.jpg')">+</button>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/b9/5d/3d/b95d3d4a0c92735731f512bdc39fa76b.jpg" alt="paket 1">
+                <span class="label">New</span>
+            </div>
+
+            <div class="content">
+                <h2>Paket 1 vel mat berry</h2>
+                <p>Kelembuatan pastry yang segar,
+                    dilengkapi matcha dingin menyegarkan.
+                </p>
+
+                <div class="price-box">
+                    <h3>Rp 70.000</h3>
+                    <button onclick="tambahKeKeranjang('paket 1 vel mat berry','70000','https://i.pinimg.com/736x/b9/5d/3d/b95d3d4a0c92735731f512bdc39fa76b.jpg')">+</button>
+                </div>
+            </div>
+
+            
+        </div>
+
+        <div class="card" data-category="hot"> 
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/07/6e/b0/076eb02db90dfd21394c93099b1df99e.jpg" alt="Dirty Matcha">
+            </div>
+
+            <div class="content">
+                <h2>Dirty Matcha</h2>
+                <p>Espresso shot bertemu matcha premium,
+                    rasa bold dan creamy yang khas.</p>
+
+                <div class="price-box">
+                    <h3>Rp 34.000</h3>
+                    <button onclick="tambahKeKeranjang('Dirty Matcha','34000','https://i.pinimg.com/736x/07/6e/b0/076eb02db90dfd21394c93099b1df99e.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="hot">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/cc/4a/bf/cc4abf62539a37ee0976a0b4b0cd4a2a.jpg" alt="paket 1">
+            </div>
+
+            <div class="content">
+                <h2>Hot Matcha Latte</h2>
+                <p> Matcha ceremonial hangat dengan tekstur creamy,
+                    cocok untuk menemani waktu santai.</p>
+                <div class="price-box">
+                    <h3>Rp 26.000</h3>
+                    <button onclick="tambahKeKeranjang('Hot Matcha latte','26000','https://i.pinimg.com/736x/cc/4a/bf/cc4abf62539a37ee0976a0b4b0cd4a2a.jpg')">+</button>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="card" data-category="hot">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/42/08/0e/42080e347cd31658638b0e27abf04406.jpg" alt="genmaicha hot">
+            </div>
+            <div class="content">
+                <h2>Genmaicha Latte</h2>
+                <p>Matcha yang dicampur dengan beras panggang,
+                    aroma panggangnya memberikan sensasi hangat.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 28.000</h3>
+                    <button onclick="tambahKeKeranjang('Genmaicha late','28000','https://i.pinimg.com/1200x/42/08/0e/42080e347cd31658638b0e27abf04406.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="hot">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/40/7b/2e/407b2e57cf626441fe134b2dc8774f55.jpg" alt="Usucha">
+            </div>
+            <div class="content">
+                <h2>Usucha</h2>
+                <p>Matcha paling murni dan otentetik,
+                    sangat cocok penikmat Matcha sejati.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 27.000</h3>
+                    <button onclick="tambahKeKeranjang('Usucha','27000','https://i.pinimg.com/1200x/40/7b/2e/407b2e57cf626441fe134b2dc8774f55.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/23/04/1c/23041c16f37f6e9f31d5ba2cb81c09fb.jpg" alt="Strawberry matcha">
+            </div>
+            <div class="content">
+                <h2>Strawberry Matcha</h2>
+                <p>Puree stroberi segar di bawah, susu ditengah,
+                    Matcha premium Diatas.permaduan yang sepurnah.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 38.000 </h3>
+                    <button onclick="tambahKeKeranjang('Strawberry','38000','https://i.pinimg.com/736x/23/04/1c/23041c16f37f6e9f31d5ba2cb81c09fb.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/08/c5/e9/08c5e9faeb9a8de1a10f0c158c989126.jpg" alt="mkk">
+            </div>
+            <div class="content">
+                <h2>Matcha Lemonade</h2>
+                <p>larutan matcha, jus lemon segear, madu, dan es batu,
+                    sangat cocok diminum saat cuaca panas terik.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 30.000</h3>
+                    <button onclick="tambahKeKeranjang('Matcha Lemonade','30000','https://i.pinimg.com/1200x/08/c5/e9/08c5e9faeb9a8de1a10f0c158c989126.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/e4/88/4b/e4884b4d600e42bccbb726ebf26cd7e2.jpg" alt="es krim">
+            </div>
+            <div class="content">
+                <h2> es krim</h2>
+                <p> es krim dengan perisa bubuk teh hijau dan daun mint,
+                    memiliki cinta rasa khas the hijau jepang
+                </p>
+                <div class="price-box">
+                    <h3>Rp 41.000</h3>
+                    <button onclick="tambahKeKeranjang('es krim','41000','https://i.pinimg.com/736x/e4/88/4b/e4884b4d600e42bccbb726ebf26cd7e2.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/f0/28/fe/f028fe744f67c1a87d4039118cfb9b84.jpg" alt="buko matcha jelly">
+            </div>
+            <div class="content">
+                <h2>Buko matcha jelly</h2>
+                <p> jelly matcha, daging kelapa muda, dan mutira dalam kua susu krim,
+                    perpaduan manis, guriih, dan segar dengan tekstur jeli yang kenyal.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 47.000</h3>
+                    <button onclick="tambahKeKeranjang('Buko matcha jelly','47000','https://i.pinimg.com/736x/f0/28/fe/f028fe744f67c1a87d4039118cfb9b84.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/d8/7b/75/d87b7562817a9d24093eee23a2c743d4.jpg" alt="Matcha Green tea latte">
+            </div>
+            <div class="content">
+                <h2>Matcha green tea late</h2>
+                <p>Hijau cerah khas dari bubuk matcha, dilapisi dengan whipped cream tebal di atas,
+                    taburan kacang, daun mint yang menyagarkan.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 45.000</h3>
+                    <button onclick="tambahKeKeranjang('Matcha green tea latte','45000','https://i.pinimg.com/736x/d8/7b/75/d87b7562817a9d24093eee23a2c743d4.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/74/0f/99/740f991a343f62a7ab5252d7731ad694.jpg" alt="Iced Mint Matcah latte">
+            </div>
+            <div class="content">
+                <h2>Iced Mint Matcha latte</h2>
+                <p>Matcha yang dicampur dengan susu, es batu, dan aroma mint segar.
+                    memiliki cinta rasa khas segar, dan kaya akan antioksidasi
+                </p>
+                <div class="price-box">
+                    <h3>Rp 45000</h3>
+                    <button onclick="tambahKeKeranjang('Iced Matcha latte','45000','https://i.pinimg.com/1200x/74/0f/99/740f991a343f62a7ab5252d7731ad694.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/20/88/a2/2088a250ce5703a1c2241b82ff697c66.jpg" alt="mkk">
+            </div>
+            <div class="content">
+                <h2>Tiramisu Matcah latte</h2>
+                <p>Perpaduan matcha sedikit pahit dengan krim tiramisu yang manis dan gurih.
+                    sangat cocok menemani waktu santai kalian.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 48.000</h3>
+                    <button onclick="tambahKeKeranjang('Tiramisu Matcha latte','48000','https://i.pinimg.com/736x/20/88/a2/2088a250ce5703a1c2241b82ff697c66.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="iced">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/4e/00/2f/4e002f5f2fc476692d59368b8cbd52f6.jpg" alt="mkk">
+            </div>
+            <div class="content">
+                <h2>Manggo Matcha latte</h2>
+                <p>Perpaduan antara rasa manis buah mangga, gurihnya susu, dan sediikit pahit khas matcha menyegarkan.
+                    cocoko untuk penambah energi di siang hari
+                </p>
+                <div class="price-box">
+                    <h3>Rp 48.000</h3>
+                    <button onclick="tambahKeKeranjang('Manggo Matcha latte','48000','https://i.pinimg.com/736x/4e/00/2f/4e002f5f2fc476692d59368b8cbd52f6.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/16/d6/37/16d6374374c33868398bd800998ca255.jpg" alt="Cromboloni">
+            </div>
+            <div class="content">
+                <h2>Cromboloni</h2>
+                <p>dilapisi lelehan Matcha premium, isian matcha custrad, lumer saat suapan pertama</p>
+                <div class="price-box">
+                    <h3>Rp 48.000</h3>
+                    <button onclink="tambahKeKeranjang('Cromboloni','48000','https://i.pinimg.com/736x/16/d6/37/16d6374374c33868398bd800998ca255.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/f4/d2/e1/f4d2e14ceff6f9909ebbfdc8ce34dae6.jpg" alt="Pistachio Delight">
+            </div>
+            <div class="content">
+                <h2>Pistachio Delight</h2>
+                <p>perpaduan bolu matcha dengan krim pistachio yang gurih, dihiasi taburan kacng
+                    pistachio cincang untuk tekstur renyah
+                </p>
+                <div class="price-box">
+                    <h3>Rp 58.000 </h3>
+                    <button onclick="tambahKeKeranjang('Pistachio Delight','58000','https://i.pinimg.com/736x/f4/d2/e1/f4d2e14ceff6f9909ebbfdc8ce34dae6.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/93/5e/77/935e77205ed856ca82cf8afdaeb0f61d.jpg" alt="Mille Crepe">
+            </div>
+            <div class="content">
+                <h2>Mille Crepe</h2>
+                <p>lapisan tipis crepe dengan krim lembut di setiap layernya, di tabruri
+                    bubuk matcha di atas.cocok dinikmati waktu santai
+                </p>
+                <div class="price-box">
+                    <h3>Rp 30.000 </h3>
+                    <button onclick="tambahKeKeranjang('Mille Crepe','30000','https://i.pinimg.com/1200x/93/5e/77/935e77205ed856ca82cf8afdaeb0f61d.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/a0/ae/12/a0ae124910f932d8f5d7fa633fa94e79.jpg" alt="choux Cream">
+            </div>
+            <div class="content">
+                <h2>choux cream</h2>
+                <p>Dengan isian Vlat matcha premium yang lumer saat di gigit</p>
+                <div class="price-box">
+                    <h3>Rp 29.000 </h3>
+                    <button onclick="tambahKeKeranjang('choux cream','29000','https://i.pinimg.com/736x/a0/ae/12/a0ae124910f932d8f5d7fa633fa94e79.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/db/b0/47/dbb0470c9fa70f227ebe423925b7413c.jpg" alt="Mochi">
+            </div>
+            <div class="content">
+                <h2>Mochi</h2>
+                <p>dengan tekstur kenyal dri tepung ketan dangan aroma matcha yang kuat,
+                    di isi deng.an es crem yang lembut</p>
+                <div class="price-box">
+                    <h3>Rp 41.000</h3>
+                    <button onclick="tambahKeKeranjang('Mochi','41000','https://i.pinimg.com/736x/db/b0/47/dbb0470c9fa70f227ebe423925b7413c.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/99/18/6f/99186f5ca3b2b0606fbd84dec6cee67c.jpg" alt="Smoothie bowl">
+            </div>
+            <div class="content">
+                <h2>Smoothie bowl</h2>
+                <p>buah yang dihaluskan dan yourget,terdapat potongan kiwi,beri,pisang</p>
+                <div class="price-box">
+                    <h3>Rp 55.000 </h3>
+                    <button onclick="tambahKeKeranjang('Smoothie bwol','55000','https://i.pinimg.com/736x/99/18/6f/99186f5ca3b2b0606fbd84dec6cee67c.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/03/e3/20/03e32095d8b0e47615fa5508fa52a865.jpg" alt="spaghetti">
+            </div>
+            <div class="content">
+                <h2>spaghetti</h2>
+                <p> cremy dan lembut dari saus alpulkat, makanan tradisional italia</p>
+                <div class="price-box">
+                    <h3>Rp 37.000</h3>
+                    <button onclick="tambahKeKeranjang('Spagetti','37000','https://i.pinimg.com/736x/03/e3/20/03e32095d8b0e47615fa5508fa52a865.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/78/d6/56/78d6562c3c947a40d58965f5945b8914.jpg" alt="Strawberry Fruit Sando">
+            </div>
+            <div class="content">
+                <h2>Strawberry Fruit Sando</h2>
+                <p>sandwich buah khas jepang. roti dan 
+                    krim didalamnya terdapat  potongan buah stroberi segar.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 39.000</h3>
+                    <button onclick="tambahKeKeranjang('Strawberry Fruit Sando','39000','https://i.pinimg.com/736x/78/d6/56/78d6562c3c947a40d58965f5945b8914.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/70/32/79/7032799fc626f6e9d4c602602aaab383.jpg" alt="Matcha Fraisier">
+            </div>
+            <div class="content">
+                <h2>Matcha Fraisier</h2>
+                <p>hijau earty,putih krim, dan merah stroberi yang segar,
+                    tekstur lembut dan renyah dari taburan almond, sangat instagrammable.
+                </p>
+                <div class="price-box">
+                    <h3>Rp 50.000</h3>
+                    <button onclick="tambahKeKeranjang('Matcah Fraisier','50000','https://i.pinimg.com/736x/70/32/79/7032799fc626f6e9d4c602602aaab383.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="special">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/1e/f4/b5/1ef4b5834c1a7eae8617e9c8869be17c.jpg" alt="Pancakek Matcha">
+            </div>
+            <div class="content">
+                <h2>Pancakek Matcah</h2>
+                <p> dengan lelahan krim putih dan tiga scoop lembut, cocok bauat santai</p>
+                <div class="price-box">
+                    <h3>Rp 40.000</h3>
+                    <button onclick="tambahKeKeranjang('Pancakek Matcah','40000','https://i.pinimg.com/736x/1e/f4/b5/1ef4b5834c1a7eae8617e9c8869be17c.jpg')">+</button>
+                </div>
+            </div>
+        </div>
+
+        
+
+    </div>
+
+
+
+
+    
+</div>
+
+    <script src="script.js"></script>
+    <script src="scripttt.js"></script>
+</section>
+    
+
+</body>
+</html>
+
+
+
+

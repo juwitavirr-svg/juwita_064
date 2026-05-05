@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pembayaran - Jujumatchaletta</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+
+  <div class="bayar-header">
+    <h1>Pembayaran</h1>
+    <p>Pilih metode pembayaran kamu</p>
+  </div>
+
+  <div class="bayar-wrapper">
+
+    <!-- KOLOM KIRI: Ringkasan Pesanan -->
+    <div class="ringkasan">
+      <h2>Ringkasan Pesanan</h2>
+      <div id="ringkasan-isi"></div>
+      <div class="ringkasan-total" id="ringkasan-total">Total: <span>Rp 0</span></div>
+    </div>
+
+    <!-- KOLOM KANAN: Form Pembayaran -->
+    <div class="form-bayar">
+
+      <!-- LANGKAH 1: Data Pemesan -->
+      <div class="langkah" id="langkah-1">
+        <h2>1. Data Pemesan</h2>
+
+        <label>Nama Lengkap</label>
+        <input type="text" id="input-nama" placeholder="Contoh: juwita"/>
+
+        <label>Nomor HP</label>
+        <input type="text" id="input-hp" placeholder="Contoh: 081234567890"/>
+
+        <label>Catatan (opsional)</label>
+        <input type="text" id="input-catatan" placeholder="Contoh: tanpa gula"/>
+
+        <button class="tombol-lanjut" onclick="lanjutKeLangkah2()">Lanjut →</button>
+      </div>
+
+      <!-- LANGKAH 2: Pilih Metode Bayar -->
+      <div class="langkah" id="langkah-2" style="display:none;">
+        <h2>2. Metode Pembayaran</h2>
+
+        <div class="metode-list">
+
+          <div class="metode-card" id="card-transfer" onclick="pilihMetode('Transfer Bank', 'card-transfer')">
+            <div class="metode-ikon">🏦</div>
+            <div class="metode-nama">Transfer Bank</div>
+            <div class="metode-sub">BCA / Mandiri / BNI / BRI</div>
+          </div>
+
+          <div class="metode-card" id="card-dompet" onclick="pilihMetode('Dompet Digital', 'card-dompet')">
+            <div class="metode-ikon">📱</div>
+            <div class="metode-nama">Dompet Digital</div>
+            <div class="metode-sub">GoPay / OVO / Dana</div>
+          </div>
+
+          <div class="metode-card" id="card-cod" onclick="pilihMetode('Bayar di Tempat', 'card-cod')">
+            <div class="metode-ikon">💵</div>
+            <div class="metode-nama">Bayar di Tempat</div>
+            <div class="metode-sub">Bayar saat pesanan tiba</div>
+          </div>
+
+          <div class="metode-card" id="card-kartu" onclick="pilihMetode('Kartu Kredit/Debit', 'card-kartu')">
+            <div class="metode-ikon">💳</div>
+            <div class="metode-nama">Kartu Kredit/Debit</div>
+            <div class="metode-sub">Visa / Mastercard</div>
+          </div>
+
+        </div>
+
+        <!-- Detail tambahan per metode -->
+        <div id="detail-transfer" class="detail-metode" style="display:none;">
+          <p>Transfer ke rekening berikut:</p>
+          <div class="info-box">
+            <p><strong>BCA</strong> — 1234567890 a/n Jujumatchaletta</p>
+            <p><strong>Mandiri</strong> — 0987654321 a/n Jujumatchaletta</p>
+          </div>
+        </div>
+
+        <div id="detail-dompet" class="detail-metode" style="display:none;">
+          <p>Transfer ke nomor berikut:</p>
+          <div class="info-box">
+            <p><strong>GoPay / OVO / Dana</strong></p>
+            <p>No. HP: <strong>081234567890</strong> (a/n Jujumatchaletta)</p>
+          </div>
+        </div>
+
+        <div id="detail-cod" class="detail-metode" style="display:none;">
+          <div class="info-box">
+            <p>Siapkan uang pas saat kurir tiba. Pesanan akan diantar dalam <strong>30-60 menit</strong>.</p>
+          </div>
+        </div>
+
+        <div id="detail-kartu" class="detail-metode" style="display:none;">
+          <label>Nomor Kartu</label>
+          <input type="text" id="input-kartu" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatKartu(this)"/>
+          <label>Nama di Kartu</label>
+          <input type="text" id="input-nama-kartu" placeholder="Sesuai kartu"/>
+          <div class="kartu-bawah">
+            <div>
+              <label>Berlaku Hingga</label>
+              <input type="text" id="input-exp" placeholder="MM/YY" maxlength="5"/>
+            </div>
+            <div>
+              <label>CVV</label>
+              <input type="text" id="input-cvv" placeholder="123" maxlength="3"/>
+            </div>
+          </div>
+        </div>
+
+        <div class="tombol-grup">
+          <button class="tombol-kembali-bayar" onclick="kembaliKeLangkah1()">← Kembali</button>
+          <button class="tombol-lanjut" onclick="prosesPembayaran()">Bayar Sekarang</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="scripttt.js"></script>
+  <script src="pembayran.js"></script>
+</body>
+</html>
